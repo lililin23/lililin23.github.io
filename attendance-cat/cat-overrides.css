@@ -1,7 +1,6 @@
 /* Provided pixel-cat artwork, displayed as sprite crops from the original files. */
 .cat-sprite {
   background-repeat: no-repeat;
-  mix-blend-mode: screen;
 }
 
 .mini-cat-image {
